@@ -1,0 +1,39 @@
+import { Link } from 'react-router'
+import { PageShell } from '../../components/layout/PageShell'
+import { quizzes } from '../../content/quizzes'
+import { useProgress } from '../../lib/progress'
+
+export function QuizIndex() {
+  const { progress } = useProgress()
+  return (
+    <PageShell
+      eyebrow="Quiz"
+      title="Cenários reais"
+      lead="Situações do dia a dia com resposta explicada — inclusive por que as alternativas erradas parecem certas."
+    >
+      <ul className="space-y-3">
+        {quizzes.map((quiz) => {
+          const entry = progress.quizzes[quiz.id]
+          return (
+            <li key={quiz.id}>
+              <Link
+                to={`/quiz/${quiz.id}`}
+                className="flex items-center gap-3 rounded-3xl border border-hairline bg-surface p-5"
+              >
+                <div className="min-w-0 flex-1">
+                  <p className="font-display text-xl font-light text-ink">{quiz.title}</p>
+                  <p className="mt-1 text-[13px] leading-snug text-ash">{quiz.description}</p>
+                </div>
+                {entry && (
+                  <span className="shrink-0 rounded-full bg-sage-pale/60 px-3 py-1 text-xs font-bold text-forest dark:text-ink">
+                    {entry.bestScore}/{entry.totalQuestions}
+                  </span>
+                )}
+              </Link>
+            </li>
+          )
+        })}
+      </ul>
+    </PageShell>
+  )
+}

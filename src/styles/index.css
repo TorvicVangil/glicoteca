@@ -1,0 +1,81 @@
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+/*
+ * Tokens do DESIGN.md (Oura): papel quente, tons terrosos, um único azul de ação.
+ * Fontes substitutas livres: Fraunces (Editorial New) e Inter (AkkuratLL).
+ */
+@theme {
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #f7f1e8;
+  --color-surface: #ffffff;
+  --color-surface-grey: #ececec;
+  --color-ink: #1c1b1a;
+  --color-ink-band: #19191c;
+  --color-stone: #4a4741;
+  --color-on-stone: #ffffff;
+  --color-ash: #838280;
+  --color-mute: #a8a5a0;
+  --color-hairline: #e1dcd3;
+  --color-silver: #cccac7;
+
+  --color-primary: #2a72de;
+  --color-on-primary: #ffffff;
+
+  --color-clay: #6b443d;
+  --color-espresso: #39221e;
+  --color-gold: #af751b;
+  --color-ochre: #bc924c;
+  --color-gold-pale: #ddbe78;
+  --color-forest: #224228;
+  --color-olive: #5c6f5d;
+  --color-sage: #849671;
+  --color-sage-pale: #ced4b8;
+
+  --color-error: #e33a22;
+  --color-on-dark: #ffffff;
+}
+
+/* Modo escuro seguindo o sistema: mesmo mundo quente, invertido. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-canvas: #171511;
+    --color-surface: #211e19;
+    --color-surface-grey: #2a2721;
+    --color-ink: #efeae1;
+    --color-ink-band: #0e0d0b;
+    --color-stone: #c6bfb3;
+    --color-on-stone: #1c1b1a;
+    --color-ash: #94908a;
+    --color-mute: #6f6b63;
+    --color-hairline: #332f29;
+    --color-silver: #4a4741;
+    --color-gold-pale: #6d5a2a;
+    --color-sage-pale: #3a4636;
+    --color-error: #ff6b4d;
+  }
+}
+
+html {
+  background-color: var(--color-canvas);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
