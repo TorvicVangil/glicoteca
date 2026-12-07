@@ -42,7 +42,7 @@ export function Home() {
           {nextLesson && (
             <Link
               to={`/aprender/${nextLesson.id}`}
-              className="mt-5 flex items-center gap-4 rounded-3xl bg-stone p-4 text-on-stone lg:p-5"
+              className="group mt-5 flex items-center gap-4 rounded-3xl bg-stone p-4 text-on-stone transition-[box-shadow,transform] active:scale-[0.99] lg:p-5 lg:hover:shadow-md"
             >
               <ModuleIllo module={nextLesson.module} size={64} />
               <div className="min-w-0 flex-1">
@@ -53,7 +53,12 @@ export function Home() {
                   {nextLesson.title}
                 </p>
               </div>
-              <span aria-hidden className="text-2xl">→</span>
+              <span
+                aria-hidden
+                className="text-2xl transition-transform lg:group-hover:translate-x-1"
+              >
+                →
+              </span>
             </Link>
           )}
 
@@ -72,7 +77,16 @@ export function Home() {
             <HomeCard to="/alimentos" title="Alimentos" text="Quanto carbo tem?" illo={<IlloAlimentos size={72} />} />
             <HomeCard to="/caderneta" title="Caderneta" text="Meus números" illo={<IlloCaderneta size={72} />} />
             <HomeCard to="/acompanhante" title="Quem convive" text="Para família e amigos" illo={<IlloAcompanhante size={72} />} />
-            <HomeCard to="/glossario" title="Glossário" text="Siglas sem mistério" illo={<IlloGlossario size={72} />} />
+            <Link
+              to="/glossario"
+              className="flex flex-col items-center rounded-3xl border border-hairline bg-surface p-4 text-center transition-[border-color,background-color,box-shadow] lg:col-span-3 lg:flex-row lg:justify-center lg:gap-4 lg:py-4 lg:text-left lg:hover:border-silver lg:hover:shadow-sm"
+            >
+              <IlloGlossario size={72} />
+              <div>
+                <p className="mt-2 font-display text-xl font-light text-ink lg:mt-0">Glossário</p>
+                <p className="mt-0.5 text-[13px] leading-snug text-ash">Siglas sem mistério</p>
+              </div>
+            </Link>
             <Link
               to="/emergencia"
               className="flex flex-col items-center rounded-3xl border-2 border-error/50 bg-error/5 p-4 text-center lg:hidden"
@@ -143,7 +157,7 @@ export function Home() {
 
           <Link
             to="/emergencia"
-            className="flex items-center gap-4 rounded-3xl border-2 border-error/50 bg-error/5 p-4"
+            className="flex items-center gap-4 rounded-3xl border-2 border-error/50 bg-error/5 p-4 transition-[background-color,transform] hover:bg-error/10 active:scale-[0.99]"
           >
             <IlloSos size={56} />
             <div>
@@ -171,7 +185,7 @@ function HomeCard({
   return (
     <Link
       to={to}
-      className="flex flex-col items-center rounded-3xl border border-hairline bg-surface p-4 text-center transition-colors lg:p-5 lg:hover:bg-canvas"
+      className="flex flex-col items-center rounded-3xl border border-hairline bg-surface p-4 text-center transition-[border-color,background-color,box-shadow,transform] active:scale-[0.98] lg:p-5 lg:hover:border-silver lg:hover:shadow-sm"
     >
       {illo}
       <p className="mt-2 font-display text-xl font-light text-ink">{title}</p>

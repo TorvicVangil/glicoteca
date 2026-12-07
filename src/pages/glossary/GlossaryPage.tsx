@@ -29,7 +29,7 @@ export function GlossaryPage() {
                 type="button"
                 onClick={() => setOpenId(open ? null : entry.id)}
                 aria-expanded={open}
-                className="flex w-full items-baseline gap-2 p-4 text-left"
+                className="flex w-full items-baseline gap-2 rounded-3xl p-4 text-left transition-colors lg:hover:bg-canvas/60"
               >
                 <span className="font-display text-lg font-light text-ink">{entry.term}</span>
                 {entry.full && <span className="text-[13px] text-ash">{entry.full}</span>}

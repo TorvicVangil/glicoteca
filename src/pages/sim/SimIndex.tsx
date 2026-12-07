@@ -51,7 +51,7 @@ export function SimIndex() {
           <li key={sim.id}>
             <Link
               to={`/simulador/${sim.id}`}
-              className="flex h-full items-center gap-4 rounded-3xl border border-hairline bg-surface p-4"
+              className="flex h-full items-center gap-4 rounded-3xl border border-hairline bg-surface p-4 transition-[border-color,box-shadow,transform] active:scale-[0.99] lg:hover:border-silver lg:hover:shadow-sm"
             >
               <sim.illo size={72} />
               <div className="min-w-0 flex-1">

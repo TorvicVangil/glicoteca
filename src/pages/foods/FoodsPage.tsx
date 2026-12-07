@@ -100,7 +100,7 @@ export function FoodsPage() {
             {results.map((food) => (
               <li
                 key={food.id}
-                className="flex items-center gap-3 rounded-2xl border border-hairline bg-surface px-4 py-3"
+                className="flex items-center gap-3 rounded-2xl border border-hairline bg-surface px-4 py-3 transition-colors lg:hover:border-silver"
               >
                 <div className="min-w-0 flex-1">
                   <p className="font-medium leading-snug text-ink">{food.name}</p>

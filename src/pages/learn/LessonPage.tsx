@@ -182,7 +182,7 @@ export function LessonPage() {
       <button
         type="button"
         onClick={advance}
-        className="mt-8 w-full rounded-full bg-primary px-6 py-3.5 text-lg font-semibold text-on-primary"
+        className="mt-8 w-full rounded-full bg-primary px-6 py-3.5 text-lg font-semibold text-on-primary lg:w-auto lg:min-w-56 lg:self-start lg:px-12"
       >
         {isLast ? 'Concluir lição' : 'Continuar'}
       </button>

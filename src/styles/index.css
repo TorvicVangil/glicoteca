@@ -63,6 +63,50 @@ html {
   background-color: var(--color-canvas);
 }
 
+/* Estados de interação do mundo "papel": foco visível, seleção quente, toque limpo. */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background-color: var(--color-gold-pale);
+  color: var(--color-ink);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-silver) transparent;
+}
+
+button,
+a,
+input[type='checkbox'] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Pills de ação (azul único): resposta ao toque e ao hover, sem mudar o repouso. */
+a[class*='bg-primary'],
+button[class*='bg-primary'] {
+  transition:
+    filter 160ms cubic-bezier(0.23, 1, 0.32, 1),
+    transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a[class*='bg-primary']:hover,
+  button[class*='bg-primary']:hover:not(:disabled) {
+    filter: brightness(0.94);
+  }
+}
+
+a[class*='bg-primary']:active,
+button[class*='bg-primary']:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
 body {
   margin: 0;
   background-color: var(--color-canvas);

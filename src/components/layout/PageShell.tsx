@@ -33,7 +33,7 @@ export function PageShell({ eyebrow, title, lead, backTo, width = 'narrow', chil
       {eyebrow && (
         <p className="text-xs font-bold uppercase tracking-[0.08em] text-ash">{eyebrow}</p>
       )}
-      <h1 className="font-display text-[34px] font-light leading-[1.1] text-ink lg:text-[40px]">
+      <h1 className="font-display text-[34px] font-light leading-[1.1] text-ink lg:text-[40px] lg:text-balance">
         {title}
       </h1>
       {lead && (

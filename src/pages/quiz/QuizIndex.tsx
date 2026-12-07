@@ -23,7 +23,7 @@ export function QuizIndex() {
             <li key={quiz.id}>
               <Link
                 to={`/quiz/${quiz.id}`}
-                className="flex h-full items-center gap-3 rounded-3xl border border-hairline bg-surface p-5"
+                className="flex h-full items-center gap-3 rounded-3xl border border-hairline bg-surface p-5 transition-[border-color,box-shadow,transform] active:scale-[0.99] lg:hover:border-silver lg:hover:shadow-sm"
               >
                 <div className="min-w-0 flex-1">
                   <p className="font-display text-xl font-light text-ink">{quiz.title}</p>
