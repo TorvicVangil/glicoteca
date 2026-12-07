@@ -6,17 +6,21 @@ interface Props {
   title: string
   lead?: string
   backTo?: { to: string; label: string }
-  /** 'wide' libera o contêiner em desktop para layouts em colunas. */
-  width?: 'narrow' | 'wide'
+  /** 'wide' libera o contêiner em desktop para layouts em colunas; 'medium' é meio-termo. */
+  width?: 'narrow' | 'medium' | 'wide'
   children: ReactNode
 }
+
+const WIDTHS = {
+  narrow: 'lg:max-w-2xl',
+  medium: 'lg:max-w-4xl',
+  wide: 'lg:max-w-5xl',
+} as const
 
 export function PageShell({ eyebrow, title, lead, backTo, width = 'narrow', children }: Props) {
   return (
     <main
-      className={`mx-auto max-w-lg px-4 pb-28 pt-6 lg:px-8 lg:pb-16 lg:pt-10 ${
-        width === 'wide' ? 'lg:max-w-5xl' : 'lg:max-w-2xl'
-      }`}
+      className={`mx-auto max-w-lg px-4 pb-28 pt-6 lg:px-8 lg:pb-16 lg:pt-10 ${WIDTHS[width]}`}
     >
       {backTo && (
         <Link

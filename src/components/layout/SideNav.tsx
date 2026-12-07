@@ -1,4 +1,8 @@
 import { Link, NavLink } from 'react-router'
+import { ProgressRing } from '../ProgressRing'
+import { lessons } from '../../content/lessons'
+import { quizzes } from '../../content/quizzes'
+import { useProgress } from '../../lib/progress'
 import { navItems, SosIcon } from './navItems'
 
 const moreLinks = [
@@ -12,6 +16,10 @@ const moreLinks = [
 
 /** Barra lateral fixa, só a partir de lg:. A BottomNav cobre o mobile. */
 export function SideNav() {
+  const { progress } = useProgress()
+  const lessonsDone = lessons.filter((l) => progress.lessons[l.id]?.completedAt).length
+  const quizzesDone = quizzes.filter((q) => progress.quizzes[q.id]).length
+
   return (
     <nav
       aria-label="Navegação principal"
@@ -80,10 +88,23 @@ export function SideNav() {
             </NavLink>
           ))}
         </div>
+
+        <div className="mt-6 flex items-center gap-3 rounded-2xl border border-hairline bg-surface px-4 py-3">
+          <ProgressRing
+            fraction={lessons.length ? lessonsDone / lessons.length : 0}
+            size={40}
+          />
+          <p className="text-[12px] leading-snug text-stone">
+            <strong className="text-ink">{lessonsDone}</strong> de {lessons.length} lições
+            <br />
+            <strong className="text-ink">{quizzesDone}</strong> de {quizzes.length} quizzes
+          </p>
+        </div>
       </div>
 
       <p className="border-t border-hairline px-7 py-4 text-[11px] leading-relaxed text-ash">
-        Material educativo. Não substitui orientação médica.
+        Regras reais, personagens fictícios. Material educativo — não substitui orientação
+        médica.
       </p>
     </nav>
   )

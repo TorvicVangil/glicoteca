@@ -43,6 +43,7 @@ export function SimPreBolus() {
       title="O momento de aplicar"
       lead="A insulina injetada é mais lenta que a digestão. Arraste o momento do bolus e veja o pico pós-refeição mudar."
       backTo={{ to: '/simulador', label: 'Simuladores' }}
+      width="medium"
     >
       <div className="space-y-4">
         <div className="rounded-2xl border border-hairline bg-surface p-4">

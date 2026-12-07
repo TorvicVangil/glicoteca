@@ -44,6 +44,7 @@ export function SimMeal() {
       title="A pizza das 21h"
       lead="Mesma contagem de carboidratos, destinos diferentes: a gordura atrasa a absorção, aumenta a resistência e empurra o pico para 3–6 h depois."
       backTo={{ to: '/simulador', label: 'Simuladores' }}
+      width="medium"
     >
       <div className="space-y-4">
         <div className="flex flex-wrap gap-2">

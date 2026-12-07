@@ -105,6 +105,7 @@ export function SimRule15() {
         title="Hipo tratada."
         lead="15 g → 15 minutos → remedição → lanche de proteção. Sem exagero, sem rebote."
         backTo={{ to: '/simulador', label: 'Simuladores' }}
+      width="medium"
       >
         <div className="space-y-3">
           <div className="rounded-2xl border border-sage bg-sage-pale/40 p-4 text-[15px] leading-relaxed text-ink">
@@ -140,6 +141,7 @@ export function SimRule15() {
       title="Regra dos 15"
       lead="Um cenário guiado. Escolha o que faria — e veja o porquê de cada resposta."
       backTo={{ to: '/simulador', label: 'Simuladores' }}
+      width="medium"
     >
       <div className="space-y-4">
         <div className="rounded-3xl border border-hairline bg-surface p-5">

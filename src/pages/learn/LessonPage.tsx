@@ -4,7 +4,7 @@ import { FictitiousBadge } from '../../components/DisclaimerBanner'
 import { Markdown } from '../../components/Markdown'
 import { ModuleIllo } from '../../components/illustrations/Illustrations'
 import { PageShell } from '../../components/layout/PageShell'
-import { lessonById, lessons, modules } from '../../content/lessons'
+import { lessonById, lessons, lessonsByModule, modules } from '../../content/lessons'
 import { useProgress } from '../../lib/progress'
 import type { LessonCallout, LessonTable } from '../../lib/types'
 
@@ -134,7 +134,9 @@ export function LessonPage() {
   }
 
   return (
-    <main className="mx-auto flex min-h-[calc(100dvh-64px)] max-w-lg flex-col px-4 pb-28 pt-6 lg:min-h-dvh lg:max-w-2xl lg:px-8 lg:pb-16 lg:pt-10">
+    <main className="mx-auto flex min-h-[calc(100dvh-64px)] max-w-lg flex-col px-4 pb-28 pt-6 lg:min-h-0 lg:max-w-5xl lg:flex-row lg:items-start lg:gap-10 lg:px-8 lg:pb-16 lg:pt-10">
+      {/* `contents` mantém o mobile intacto; em lg vira a coluna de leitura. */}
+      <div className="contents lg:flex lg:min-h-[70dvh] lg:min-w-0 lg:max-w-2xl lg:flex-1 lg:flex-col">
       <div className="flex items-center gap-3">
         <button
           type="button"
@@ -184,6 +186,86 @@ export function LessonPage() {
       >
         {isLast ? 'Concluir lição' : 'Continuar'}
       </button>
+      </div>
+
+      {/* Navegação da lição e do capítulo — só desktop. */}
+      <aside className="sticky top-10 hidden w-64 shrink-0 lg:block">
+        <p className="text-xs font-bold uppercase tracking-[0.08em] text-ash">Nesta lição</p>
+        <ol className="mt-2 space-y-1">
+          {lesson.sections.map((s, i) => {
+            const current = step === i + 1
+            const done = completed.has(s.id)
+            return (
+              <li key={s.id}>
+                <button
+                  type="button"
+                  onClick={() => setStep(i + 1)}
+                  className={`flex w-full items-center gap-2 rounded-xl px-2.5 py-1.5 text-left text-[13px] leading-snug transition-colors ${
+                    current
+                      ? 'bg-surface font-semibold text-ink shadow-sm'
+                      : 'text-stone hover:bg-surface/60'
+                  }`}
+                >
+                  <span
+                    aria-hidden
+                    className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${
+                      done
+                        ? 'bg-olive text-on-dark'
+                        : current
+                          ? 'bg-ink text-canvas'
+                          : 'bg-hairline text-stone'
+                    }`}
+                  >
+                    {done ? '✓' : i + 1}
+                  </span>
+                  {s.title}
+                </button>
+              </li>
+            )
+          })}
+        </ol>
+
+        {mod && (
+          <>
+            <p className="mt-6 text-xs font-bold uppercase tracking-[0.08em] text-ash">
+              {mod.title}
+            </p>
+            <ul className="mt-2 space-y-1">
+              {lessonsByModule(mod.id).map((l) => {
+                const current = l.id === lesson.id
+                const done = Boolean(progress.lessons[l.id]?.completedAt)
+                return (
+                  <li key={l.id}>
+                    <Link
+                      to={`/aprender/${l.id}`}
+                      className={`flex items-center gap-2 rounded-xl px-2.5 py-1.5 text-[13px] leading-snug transition-colors ${
+                        current
+                          ? 'bg-surface font-semibold text-ink shadow-sm'
+                          : 'text-stone hover:bg-surface/60'
+                      }`}
+                    >
+                      <span
+                        aria-hidden
+                        className={`h-1.5 w-1.5 shrink-0 rounded-full ${
+                          done ? 'bg-olive' : current ? 'bg-ink' : 'bg-silver'
+                        }`}
+                      />
+                      <span className="min-w-0 flex-1">{l.title}</span>
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </>
+        )}
+
+        <Link
+          to="/aprender"
+          className="mt-5 inline-flex items-center gap-1 text-[13px] font-medium text-stone"
+        >
+          <span aria-hidden>←</span> Trilha completa
+        </Link>
+      </aside>
     </main>
   )
 }

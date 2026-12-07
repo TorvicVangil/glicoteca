@@ -41,6 +41,7 @@ export function SimIOB() {
       title="Empilhamento de insulina"
       lead="Glicemia 220, correção aplicada. O número ainda não desceu e a tentação de corrigir de novo aparece. A insulina rápida age por 4–5 horas — veja o que a segunda dose faz."
       backTo={{ to: '/simulador', label: 'Simuladores' }}
+      width="medium"
     >
       <div className="space-y-4">
         <div className="rounded-2xl border border-hairline bg-surface p-4">
