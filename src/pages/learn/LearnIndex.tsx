@@ -12,8 +12,9 @@ export function LearnIndex() {
       eyebrow="Trilha"
       title="Aprender"
       lead="Oito capítulos, cada lição em passos curtinhos. Comece de onde quiser."
+      width="wide"
     >
-      <div className="space-y-5">
+      <div className="space-y-5 lg:grid lg:grid-cols-2 lg:items-start lg:gap-5 lg:space-y-0">
         {modules.map((mod) => {
           const items = lessonsByModule(mod.id)
           if (items.length === 0) return null

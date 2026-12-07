@@ -11,18 +11,19 @@ export function QuizIndex() {
       eyebrow="Quiz"
       title="Cenários reais"
       lead="Situações do dia a dia com resposta explicada — inclusive por que as alternativas erradas parecem certas."
+      width="wide"
     >
       <div className="mb-4 flex justify-center">
         <IlloQuiz size={110} />
       </div>
-      <ul className="space-y-3">
+      <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
         {quizzes.map((quiz) => {
           const entry = progress.quizzes[quiz.id]
           return (
             <li key={quiz.id}>
               <Link
                 to={`/quiz/${quiz.id}`}
-                className="flex items-center gap-3 rounded-3xl border border-hairline bg-surface p-5"
+                className="flex h-full items-center gap-3 rounded-3xl border border-hairline bg-surface p-5"
               >
                 <div className="min-w-0 flex-1">
                   <p className="font-display text-xl font-light text-ink">{quiz.title}</p>

@@ -41,16 +41,17 @@ export function SimIndex() {
       eyebrow="Simulador"
       title="Veja as curvas"
       lead="Brinque com um corpo de exemplo e entenda o formato de cada fenômeno — os fenômenos são reais, o corpo é fictício. Serve para aprender o raciocínio, nunca para calcular dose."
+      width="wide"
     >
       <div className="mb-5">
         <FictitiousBadge />
       </div>
-      <ul className="space-y-3">
+      <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
         {sims.map((sim) => (
           <li key={sim.id}>
             <Link
               to={`/simulador/${sim.id}`}
-              className="flex items-center gap-4 rounded-3xl border border-hairline bg-surface p-4"
+              className="flex h-full items-center gap-4 rounded-3xl border border-hairline bg-surface p-4"
             >
               <sim.illo size={72} />
               <div className="min-w-0 flex-1">

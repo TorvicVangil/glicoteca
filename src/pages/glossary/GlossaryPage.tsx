@@ -14,13 +14,17 @@ export function GlossaryPage() {
       eyebrow="Glossário"
       title="As siglas, sem mistério"
       lead="Toque num termo para abrir a explicação completa."
+      width="wide"
     >
-      <ul className="space-y-2">
+      <ul className="space-y-2 lg:columns-2 lg:gap-4 lg:space-y-0">
         {sorted.map((entry) => {
           const open = openId === entry.id
           const lesson = entry.lessonId ? lessonById(entry.lessonId) : undefined
           return (
-            <li key={entry.id} className="rounded-3xl border border-hairline bg-surface">
+            <li
+              key={entry.id}
+              className="rounded-3xl border border-hairline bg-surface lg:mb-4 lg:break-inside-avoid"
+            >
               <button
                 type="button"
                 onClick={() => setOpenId(open ? null : entry.id)}

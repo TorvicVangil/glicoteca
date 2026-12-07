@@ -43,6 +43,7 @@ export function FoodsPage() {
       eyebrow="Alimentos"
       title="Quanto carbo tem?"
       lead="Alimentos do dia a dia brasileiro, em medidas caseiras. Monte um prato e veja a soma."
+      width="wide"
     >
       <div className="mb-4 flex justify-center">
         <IlloAlimentos size={96} />
@@ -115,7 +116,7 @@ export function FoodsPage() {
         </section>
       )}
 
-      <ul className="mt-4 space-y-2">
+      <ul className="mt-4 space-y-2 lg:grid lg:grid-cols-2 lg:gap-3 lg:space-y-0">
         {results.map((food) => (
           <li
             key={food.id}
@@ -139,7 +140,7 @@ export function FoodsPage() {
           </li>
         ))}
         {results.length === 0 && (
-          <li className="rounded-2xl border border-hairline bg-surface px-4 py-6 text-center text-sm text-ash">
+          <li className="rounded-2xl border border-hairline bg-surface px-4 py-6 text-center text-sm text-ash lg:col-span-2">
             Nada encontrado — tente outro nome ou limpe o filtro.
           </li>
         )}

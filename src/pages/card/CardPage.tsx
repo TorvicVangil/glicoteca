@@ -54,7 +54,7 @@ export function CardPage() {
       </div>
 
       {/* O cartão em si — única coisa visível na impressão. */}
-      <div className="mx-auto max-w-lg px-4 pb-28 print:max-w-none print:p-0 print:pb-0">
+      <div className="mx-auto max-w-lg px-4 pb-28 lg:pb-16 print:max-w-none print:p-0 print:pb-0">
         <div className="rounded-2xl border-2 border-error bg-white p-5 text-[#1c1b1a] print:rounded-none print:border-4">
           <p className="text-lg font-black uppercase tracking-wide text-error">
             Tenho diabetes tipo 1

@@ -134,7 +134,7 @@ export function LessonPage() {
   }
 
   return (
-    <main className="mx-auto flex min-h-[calc(100dvh-64px)] max-w-lg flex-col px-4 pb-28 pt-6">
+    <main className="mx-auto flex min-h-[calc(100dvh-64px)] max-w-lg flex-col px-4 pb-28 pt-6 lg:min-h-dvh lg:max-w-2xl lg:px-8 lg:pb-16 lg:pt-10">
       <div className="flex items-center gap-3">
         <button
           type="button"

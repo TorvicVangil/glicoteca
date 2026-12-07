@@ -51,7 +51,7 @@ export function CompanionPage() {
   }, [step])
 
   return (
-    <main className="mx-auto max-w-lg px-4 pb-28 pt-8">
+    <main className="mx-auto max-w-lg px-4 pb-28 pt-8 lg:max-w-2xl lg:px-8 lg:pb-16 lg:pt-10">
       <p className="text-xs font-bold uppercase tracking-[0.08em] text-ash">
         Para quem convive · pais, escola, amigos, trabalho
       </p>
