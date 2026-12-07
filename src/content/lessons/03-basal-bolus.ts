@@ -11,7 +11,7 @@ export const lesson: Lesson = {
     {
       id: 'duas-funcoes',
       title: 'Duas insulinas, três funções',
-      body: 'No esquema basal-bolus (múltiplas aplicações ou bomba), a [insulina basal](gloss:basal) cobre as necessidades de fundo. Já a insulina rápida — o [bolus](gloss:bolus) — cobre **duas coisas diferentes**: o que você come e a glicemia que já está acima do alvo. Cada uma dessas partes tem seu próprio parâmetro: a [relação I:C](gloss:ic) para a comida e o [FS](gloss:fs) para a correção.',
+      body: 'A [basal](gloss:basal) cobre o corpo em repouso, o dia todo. O [bolus](gloss:bolus) (rápida) cobre **duas coisas**: a comida — régua da [relação I:C](gloss:ic) — e a glicose acima do alvo — régua do [FS](gloss:fs).',
     },
     {
       id: 'formula',
@@ -25,12 +25,20 @@ export const lesson: Lesson = {
     {
       id: 'tipos-de-insulina',
       title: 'Velocidades diferentes',
-      body: 'As insulinas rápidas (lispro, asparte, glulisina) começam a agir em 10–20 min, picam entre 1 e 2,5 h e seguem agindo por 4–5 h ou mais. As ultrarrápidas (Fiasp, Lyumjev) encurtam o início. A Regular humana é mais lenta em tudo. Essa diferença de velocidade é o que define o [pré-bolus](gloss:pre-bolus) de cada uma.',
+      body: 'Cada insulina tem seu ritmo — e é ele que define o [pré-bolus](gloss:pre-bolus).',
+      table: {
+        headers: ['Insulina', 'Começa', 'Pico', 'Dura'],
+        rows: [
+          ['Rápida (lispro, asparte)', '10–20 min', '1–2,5 h', '4–5 h'],
+          ['Ultrarrápida (Fiasp, Lyumjev)', '~5 min', '1–2 h', '4 h'],
+          ['Regular humana', '30–60 min', '2–4 h', '6 h'],
+        ],
+      },
     },
     {
       id: 'registro',
       title: 'Sem registro, não há ajuste',
-      body: 'Registre doses, horários e glicemias (no app do sensor, no app da SBD ou no [Nightscout](gloss:nightscout)). Sem registro não dá para saber se o problema foi a relação I:C, o FS, o horário ou a contagem — e a consulta vira adivinhação.',
+      body: 'Registre doses, horários e glicemias (app do sensor, app da SBD ou [Nightscout](gloss:nightscout)). Sem registro, a consulta vira adivinhação.',
     },
   ],
 }

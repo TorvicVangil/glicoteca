@@ -1,10 +1,14 @@
 import { Link } from 'react-router'
 import {
+  IlloAcompanhante,
+  IlloAlimentos,
+  IlloCaderneta,
   IlloGlossario,
   IlloHero,
   IlloQuiz,
   IlloSim,
   IlloSos,
+  IlloTreino,
   ModuleIllo,
 } from '../components/illustrations/Illustrations'
 import { ProgressRing } from '../components/ProgressRing'
@@ -62,6 +66,10 @@ export function Home() {
       <div className="mt-6 grid grid-cols-2 gap-3">
         <HomeCard to="/simulador" title="Simular" text="Curvas para mexer" illo={<IlloSim size={72} />} />
         <HomeCard to="/quiz" title="Quiz" text="E se fosse com você?" illo={<IlloQuiz size={72} />} />
+        <HomeCard to="/treino" title="Treino" text="Pratique a conta" illo={<IlloTreino size={72} />} />
+        <HomeCard to="/alimentos" title="Alimentos" text="Quanto carbo tem?" illo={<IlloAlimentos size={72} />} />
+        <HomeCard to="/caderneta" title="Caderneta" text="Meus números" illo={<IlloCaderneta size={72} />} />
+        <HomeCard to="/acompanhante" title="Quem convive" text="Para família e amigos" illo={<IlloAcompanhante size={72} />} />
         <HomeCard to="/glossario" title="Glossário" text="Siglas sem mistério" illo={<IlloGlossario size={72} />} />
         <Link
           to="/emergencia"

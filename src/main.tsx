@@ -7,7 +7,12 @@ import { EmergencyPage } from './pages/emergency/EmergencyPage'
 import { GlossaryPage } from './pages/glossary/GlossaryPage'
 import { LearnIndex } from './pages/learn/LearnIndex'
 import { LessonPage } from './pages/learn/LessonPage'
+import { CardPage } from './pages/card/CardPage'
+import { CompanionPage } from './pages/companion/CompanionPage'
+import { FoodsPage } from './pages/foods/FoodsPage'
+import { NotebookPage } from './pages/notebook/NotebookPage'
 import { QuizIndex } from './pages/quiz/QuizIndex'
+import { TrainerPage } from './pages/trainer/TrainerPage'
 import { QuizPlay } from './pages/quiz/QuizPlay'
 import { SimIOB } from './pages/sim/SimIOB'
 import { SimIndex } from './pages/sim/SimIndex'
@@ -31,6 +36,11 @@ const router = createBrowserRouter([
       { path: '/quiz', element: <QuizIndex /> },
       { path: '/quiz/:quizId', element: <QuizPlay /> },
       { path: '/glossario', element: <GlossaryPage /> },
+      { path: '/caderneta', element: <NotebookPage /> },
+      { path: '/treino', element: <TrainerPage /> },
+      { path: '/alimentos', element: <FoodsPage /> },
+      { path: '/cartao', element: <CardPage /> },
+      { path: '/acompanhante', element: <CompanionPage /> },
       { path: '/emergencia', element: <EmergencyPage /> },
       { path: '*', element: <Home /> },
     ],

@@ -12,12 +12,16 @@ export const lesson: Lesson = {
     {
       id: 'cetoacidose',
       title: 'Por que hiperglicemia pode virar emergência',
-      body: 'No DM1, a falta de insulina pode levar à [cetoacidose](gloss:cetoacidose). Febre, infecções e estresse **aumentam** a necessidade de insulina — mesmo comendo pouco. Por isso a regra número 1 dos dias de doença: **nunca suspenda a insulina basal** por estar sem fome ou enjoado, salvo orientação médica.',
+      body: 'Sem insulina, o corpo queima gordura e produz cetonas — é a [cetoacidose](gloss:cetoacidose). Febre, infecção e estresse **aumentam** a necessidade de insulina, mesmo comendo pouco.',
+      callout: {
+        type: 'alerta',
+        body: 'Regra nº 1 do dia de doença: **nunca suspenda a basal** por estar sem fome ou enjoado, salvo orientação médica.',
+      },
     },
     {
       id: 'cetonas',
       title: 'Quando e como medir cetonas',
-      body: 'Glicemia acima de **250 mg/dL persistente**, ou sintomas como náusea, dor abdominal e hálito com cheiro de fruta: meça cetonas (fita de cetonemia no sangue ou de urina). Hidrate-se e meça glicose com mais frequência. Peça à sua equipe um **"plano de dias de doença" por escrito**, com doses extras de correção.',
+      body: 'Acima de **250 mg/dL persistente**, ou com náusea, dor na barriga e hálito adocicado: meça cetonas (fita de sangue ou urina). Hidrate e meça glicose com mais frequência. Peça à equipe um **plano de dias de doença por escrito**.',
     },
     {
       id: 'bomba',

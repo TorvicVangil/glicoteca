@@ -11,17 +11,17 @@ export const lesson: Lesson = {
     {
       id: 'niveis',
       title: 'Dois níveis de contagem',
-      body: 'A [SBD](gloss:sbd) descreve dois níveis: o **básico**, com listas de equivalentes, e o **avançado**, em gramas, indicado para quem usa múltiplas aplicações ou bomba em esquema basal-bolus. É o avançado que permite comer com flexibilidade e calcular o bolus exato.',
+      body: 'A [SBD](gloss:sbd) descreve dois níveis: **básico** (listas de equivalentes) e **avançado** (em gramas). O avançado é o que dá liberdade: comer de tudo e cobrir na medida.',
     },
     {
       id: 'fontes',
       title: 'Onde achar os números',
-      body: '- **Rótulo nutricional**: carboidrato total da porção (atenção ao tamanho da porção!).\n- **Tabela TACO**: alimentos brasileiros sem rótulo (arroz, feijão, frutas).\n- **App oficial de contagem da SBD**: busca alimentos e também calcula bolus.\n- **Tabelas de bolso** de medidas caseiras (colher de arroz ≈ X g).',
+      body: '- **Rótulo**: carboidrato total da porção (olhe o tamanho da porção!).\n- **[Alimentos BR](/alimentos)** aqui no app: medidas caseiras brasileiras, offline.\n- **Tabela TACO** e **app de contagem da SBD** para o resto.',
     },
     {
       id: 'pesar',
       title: 'Pese no começo, calibre o olho',
-      body: 'Nas primeiras semanas, pese arroz, macarrão, pão e frutas. Depois de calibrado o olho, pese só de vez em quando para conferir. O erro de estimativa é a causa mais comum de pós-refeição fora do alvo — e ninguém acerta sempre.',
+      body: 'Nas primeiras semanas, pese arroz, macarrão, pão e frutas. Depois, o olho calibrado resolve — pese só de vez em quando. Errar a estimativa é a causa nº 1 de pós-refeição fora do alvo, e acontece com todo mundo.',
       callout: {
         type: 'dica',
         body: 'Fotografe o prato junto com o registro da dose: na consulta, a foto responde o que a memória esquece.',

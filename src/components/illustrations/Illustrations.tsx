@@ -309,6 +309,87 @@ export function IlloGlossario({ size, className }: IlloProps) {
   )
 }
 
+/** Caderneta "Meus números" — caderninho com lápis. */
+export function IlloCaderneta({ size, className }: IlloProps) {
+  return (
+    <Frame bg={C.sagePale} size={size} className={className}>
+      <rect x="32" y="28" width="52" height="66" rx="8" fill={C.white} stroke={C.olive} strokeWidth="3" />
+      <path d="M32 40 h52 M42 54 h24 M42 64 h30 M42 74 h20" stroke={C.sage} strokeWidth="3" strokeLinecap="round" />
+      <circle cx="40" cy="34" r="2.5" fill={C.olive} />
+      <circle cx="48" cy="34" r="2.5" fill={C.olive} />
+      {/* lápis */}
+      <g transform="rotate(40 88 70)">
+        <rect x="82" y="46" width="10" height="38" rx="2" fill={C.gold} stroke={C.goldDeep} strokeWidth="2.5" />
+        <path d="M82 84 L 87 96 L 92 84 Z" fill={C.espresso} />
+      </g>
+    </Frame>
+  )
+}
+
+/** Modo treino — gota com lápis e continha. */
+export function IlloTreino({ size, className }: IlloProps) {
+  return (
+    <Frame bg={C.goldPale} size={size} className={className}>
+      <Drop x={42} y={66} scale={0.75} />
+      {/* quadro com conta */}
+      <rect x="64" y="34" width="36" height="30" rx="6" fill={C.white} stroke={C.clay} strokeWidth="3" />
+      <text x="82" y="54" textAnchor="middle" fontSize="15" fontWeight="700" fill={C.blueDeep}>
+        ÷ =
+      </text>
+      <path d="M70 78 l4 8 M78 78 l-4 8" stroke={C.olive} strokeWidth="3" strokeLinecap="round" />
+      <path d="M88 80 l8 0 M92 76 l0 8" stroke={C.goldDeep} strokeWidth="3" strokeLinecap="round" />
+    </Frame>
+  )
+}
+
+/** Alimentos — cesta de feira. */
+export function IlloAlimentos({ size, className }: IlloProps) {
+  return (
+    <Frame bg={C.sagePale} size={size} className={className}>
+      {/* cesta */}
+      <path d="M30 62 h60 l-8 32 h-44 Z" fill={C.gold} stroke={C.goldDeep} strokeWidth="3" strokeLinejoin="round" />
+      <path d="M38 62 a22 22 0 0 1 44 0" fill="none" stroke={C.goldDeep} strokeWidth="4" strokeLinecap="round" />
+      <path d="M40 70 l4 18 M55 70 l2 18 M70 70 l-2 18 M84 70 l-4 18" stroke={C.goldDeep} strokeWidth="2" opacity="0.5" />
+      {/* frutas saindo */}
+      <circle cx="46" cy="54" r="9" fill={C.red} opacity="0.85" />
+      <circle cx="64" cy="50" r="10" fill={C.olive} />
+      <path d="M64 40 q3 -5 7 -5" stroke={C.forest} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path d="M76 58 q4 -14 12 -18" stroke={C.gold} strokeWidth="7" strokeLinecap="round" fill="none" />
+    </Frame>
+  )
+}
+
+/** Modo acompanhante — Gli de mãos dadas com gota azul (quem cuida). */
+export function IlloAcompanhante({ size, className }: IlloProps) {
+  return (
+    <Frame bg="#dce4f2" size={size} className={className}>
+      <Drop x={40} y={66} scale={0.72} />
+      <Drop x={82} y={62} scale={0.88} body="#7fa3e0" outline={C.blueDeep} />
+      {/* mãos dadas */}
+      <path d="M56 76 Q 62 82 67 76" stroke={C.blueDeep} strokeWidth="4" fill="none" strokeLinecap="round" />
+      {/* coração */}
+      <path
+        d="M60 30 c -3 -6 -12 -5 -12 2 c 0 6 8 10 12 13 c 4 -3 12 -7 12 -13 c 0 -7 -9 -8 -12 -2 Z"
+        fill={C.red}
+        opacity="0.8"
+      />
+    </Frame>
+  )
+}
+
+/** Cartão de emergência — cartãozinho com cruz e gota. */
+export function IlloCartao({ size, className }: IlloProps) {
+  return (
+    <Frame bg="#f6d7cf" size={size} className={className}>
+      <rect x="22" y="38" width="76" height="48" rx="8" fill={C.white} stroke={C.clay} strokeWidth="3" />
+      <rect x="30" y="48" width="14" height="14" rx="3" fill={C.red} />
+      <path d="M35 51 v8 M31 55 h8" stroke={C.white} strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M52 52 h36 M52 62 h28 M52 72 h32" stroke={C.sage} strokeWidth="3.5" strokeLinecap="round" />
+      <Drop x={36} y={76} scale={0.32} />
+    </Frame>
+  )
+}
+
 export const MODULE_ILLOS: Record<number, (p: IlloProps) => React.ReactElement> = {
   1: IlloEntender,
   2: IlloChave,

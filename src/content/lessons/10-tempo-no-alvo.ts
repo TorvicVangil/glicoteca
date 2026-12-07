@@ -11,7 +11,7 @@ export const lesson: Lesson = {
     {
       id: 'por-que-tir',
       title: 'Por que não só a glicada',
-      body: 'A [hemoglobina glicada](gloss:hba1c) continua importante, mas é uma **média** e esconde oscilações: duas pessoas com a mesma glicada podem ter dias completamente diferentes. Em 2019 um consenso internacional definiu metas para quem usa sensor, hoje adotadas por ADA, SBD e pelos softwares dos sensores.',
+      body: 'A [glicada](gloss:hba1c) é uma **média** — esconde as oscilações. Duas pessoas com a mesma glicada podem ter dias completamente diferentes. Para quem usa sensor, a métrica do dia a dia é o tempo no alvo.',
     },
     {
       id: 'metas',
@@ -35,7 +35,7 @@ export const lesson: Lesson = {
     {
       id: 'agp',
       title: 'O relatório que guia os ajustes',
-      body: 'Use o [AGP](gloss:agp) (perfil ambulatorial de glicose) de 14 dias do LibreView ou do app do seu sensor. Ele mostra **em que horário** os problemas se repetem — o que ajuda a decidir se o ajuste é na basal, na relação I:C de uma refeição específica ou no pré-bolus. Abra uma vez por semana e escolha um problema por vez para investigar.',
+      body: 'O [AGP](gloss:agp) de 14 dias (app do sensor) mostra **em que horário** o problema se repete. Abra uma vez por semana e investigue **um** problema por vez.',
     },
   ],
 }

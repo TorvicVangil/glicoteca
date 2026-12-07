@@ -16,11 +16,12 @@ export const lesson: Lesson = {
     {
       id: 'onde-pegar',
       title: 'Onde retirar',
-      body: '- **Unidade Básica de Saúde (UBS)**: cadastro, receita e retirada de insulinas NPH/Regular e insumos.\n- **Farmácia Popular**: insulinas também disponíveis gratuitamente com receita e documento.\n- **Farmácias de componente especializado do estado**: insulinas análogas (lispro, asparte, glargina) foram incorporadas ao SUS para DM1 — o acesso passa por processo administrativo com laudo (LME), receita e relatório médico.\n- Sensores de glicose: a incorporação no SUS começou por grupos específicos (como crianças e adolescentes com DM1) e muda com o tempo — pergunte à sua equipe o estado atual e os critérios no seu estado.',
-      callout: {
-        type: 'dica',
-        body: 'Negativa de item incorporado? Registre por escrito (protocolo), procure a ouvidoria do SUS (136) e a Defensoria Pública — a via judicial para insumos de diabetes é comum e costuma ser rápida.',
-      },
+      body: '- **UBS**: cadastro, receita e retirada de NPH/Regular e insumos.\n- **Farmácia Popular**: insulinas grátis com receita e documento.\n- **Farmácia especializada do estado**: análogas (lispro, asparte, glargina) para DM1 — pede laudo (LME), receita e relatório.\n- **Sensores**: incorporação começou por grupos específicos (crianças e adolescentes) e muda com o tempo — pergunte à equipe.',
+    },
+    {
+      id: 'negativa',
+      title: 'Negaram? O caminho',
+      body: '1. Peça a negativa **por escrito** (protocolo).\n2. Ouvidoria do SUS: **136**.\n3. **Defensoria Pública** — a via judicial para insumos de diabetes é comum e costuma ser rápida.',
     },
     {
       id: 'outros-direitos',

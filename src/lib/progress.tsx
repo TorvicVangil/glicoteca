@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react'
 import { loadProgress, saveProgress } from './storage'
-import type { ProgressState } from './types'
+import type { NotebookState, ProgressState } from './types'
 
 interface ProgressApi {
   progress: ProgressState
@@ -8,6 +8,8 @@ interface ProgressApi {
   completeLesson: (lessonId: string, sectionIds: string[]) => void
   recordQuiz: (quizId: string, score: number, totalQuestions: number) => void
   acceptDisclaimer: () => void
+  saveNotebook: (notebook: NotebookState) => void
+  recordTrainer: (correct: boolean) => void
 }
 
 const ProgressContext = createContext<ProgressApi | null>(null)
@@ -88,9 +90,46 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     }))
   }, [update])
 
+  const saveNotebook = useCallback(
+    (notebook: NotebookState) => {
+      update((prev) => ({
+        ...prev,
+        notebook: { ...notebook, updatedAt: new Date().toISOString() },
+      }))
+    },
+    [update],
+  )
+
+  const recordTrainer = useCallback(
+    (correct: boolean) => {
+      update((prev) => {
+        const t = prev.trainer ?? { streak: 0, bestStreak: 0, answered: 0, correct: 0 }
+        const streak = correct ? t.streak + 1 : 0
+        return {
+          ...prev,
+          trainer: {
+            streak,
+            bestStreak: Math.max(t.bestStreak, streak),
+            answered: t.answered + 1,
+            correct: t.correct + (correct ? 1 : 0),
+          },
+        }
+      })
+    },
+    [update],
+  )
+
   const api = useMemo(
-    () => ({ progress, toggleSection, completeLesson, recordQuiz, acceptDisclaimer }),
-    [progress, toggleSection, completeLesson, recordQuiz, acceptDisclaimer],
+    () => ({
+      progress,
+      toggleSection,
+      completeLesson,
+      recordQuiz,
+      acceptDisclaimer,
+      saveNotebook,
+      recordTrainer,
+    }),
+    [progress, toggleSection, completeLesson, recordQuiz, acceptDisclaimer, saveNotebook, recordTrainer],
   )
 
   return <ProgressContext.Provider value={api}>{children}</ProgressContext.Provider>

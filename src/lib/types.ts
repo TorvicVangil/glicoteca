@@ -72,11 +72,47 @@ export interface GlossaryEntry {
   lessonId?: string
 }
 
+/**
+ * Caderneta "Meus números": anotações pessoais do usuário, guardadas só no
+ * aparelho. O app NUNCA faz contas com esses valores (RDC 657/2022) — eles
+ * existem para consulta própria e para mostrar à equipe de saúde.
+ */
+export interface NotebookState {
+  /** Fator de sensibilidade anotado (texto livre, ex.: "45 mg/dL"). */
+  fs?: string
+  /** Relação I:C (texto livre, ex.: "1:10 · manhã 1:8"). */
+  ic?: string
+  /** Dose diária total típica (texto livre). */
+  ddt?: string
+  /** Alvo/faixa combinada com a equipe. */
+  alvo?: string
+  /** Insulinas em uso. */
+  insulinas?: string
+  /** Nome para o cartão de emergência. */
+  nome?: string
+  /** Contato de emergência (nome e telefone). */
+  contato?: string
+  /** Observações livres. */
+  notas?: string
+  updatedAt?: string
+}
+
+export interface TrainerProgress {
+  /** Sequência atual de acertos. */
+  streak: number
+  /** Melhor sequência. */
+  bestStreak: number
+  answered: number
+  correct: number
+}
+
 export interface ProgressState {
   version: 1
   lessons: Record<string, { completedSections: string[]; completedAt?: string }>
   quizzes: Record<string, { bestScore: number; totalQuestions: number; attempts: number; lastAt: string }>
   settings: { disclaimerAcceptedAt?: string }
+  notebook?: NotebookState
+  trainer?: TrainerProgress
 }
 
 export const emptyProgress = (): ProgressState => ({

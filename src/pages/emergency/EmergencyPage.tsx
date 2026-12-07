@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { Markdown } from '../../components/Markdown'
 import { IlloSos } from '../../components/illustrations/Illustrations'
 import { PageShell } from '../../components/layout/PageShell'
@@ -113,6 +114,13 @@ export function EmergencyPage() {
             ))}
           </ul>
         </section>
+
+        <Link
+          to="/cartao"
+          className="block rounded-3xl border border-hairline bg-surface p-4 text-center font-semibold text-ink"
+        >
+          Imprimir meu cartão de emergência →
+        </Link>
 
         <p className="text-[13px] leading-relaxed text-ash">
           Material educativo — siga o plano combinado com a sua equipe de saúde. Em dúvida
