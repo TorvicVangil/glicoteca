@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 8,
   title: 'Seus direitos no Brasil',
   subtitle: 'O que o SUS deve fornecer e como pedir',
+  oneLiner: 'Insulina e insumos de graça são direito por lei — e negativa se resolve com protocolo, ouvidoria e Defensoria.',
   minutes: 7,
   sections: [
     {

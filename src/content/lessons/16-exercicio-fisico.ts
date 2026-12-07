@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 7,
   title: 'Exercício físico',
   subtitle: 'Por que corrida derruba, musculação às vezes sobe, e a hipo chega de madrugada',
+  oneLiner: 'Correr derruba a glicose na hora; treino pesado pode subir — e a queda de verdade pode vir só de madrugada.',
   minutes: 8,
   sections: [
     {

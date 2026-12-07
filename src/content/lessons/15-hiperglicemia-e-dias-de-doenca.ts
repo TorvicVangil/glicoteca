@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 6,
   title: 'Hiperglicemia e dias de doença',
   subtitle: 'Cetonas, febre e o dia em que comer pouco não reduz a insulina',
+  oneLiner: 'Doente e sem fome? A insulina basal continua — e glicose alta que não desce pede teste de cetonas.',
   minutes: 7,
   quizId: 'dias-de-doenca',
   sections: [

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 2,
   title: 'Insulina ativa e empilhamento',
   subtitle: 'A dose anterior ainda está trabalhando',
+  oneLiner: 'A insulina de agora trabalha por 4–5 horas. Corrigir de novo cedo demais é dose em cima de dose — e hipo depois.',
   minutes: 5,
   quizId: 'insulina-correcao',
   sections: [

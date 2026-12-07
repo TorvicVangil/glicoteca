@@ -23,6 +23,8 @@ export interface Lesson {
   module: number
   title: string
   subtitle: string
+  /** Resumo em uma frase, linguagem para todas as idades. */
+  oneLiner: string
   minutes: number
   sections: LessonSection[]
   quizId?: string

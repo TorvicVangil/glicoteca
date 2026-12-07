@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 1,
   title: 'Tipos de diabetes e mitos',
   subtitle: 'DM1, DM2, LADA — e as frases que você vai ouvir por aí',
+  oneLiner: 'Existem vários tipos de diabetes, e nenhum deles foi causado por comer doce.',
   minutes: 5,
   sections: [
     {

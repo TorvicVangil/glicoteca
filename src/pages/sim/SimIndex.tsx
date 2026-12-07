@@ -1,5 +1,11 @@
 import { Link } from 'react-router'
 import { FictitiousBadge } from '../../components/DisclaimerBanner'
+import {
+  IlloHipo,
+  IlloPrato,
+  IlloSensor,
+  IlloSim,
+} from '../../components/illustrations/Illustrations'
 import { PageShell } from '../../components/layout/PageShell'
 
 const sims = [
@@ -7,21 +13,25 @@ const sims = [
     id: 'refeicao',
     title: 'A pizza das 21h',
     text: 'Refeição gordurosa vs normal — e o que o bolus dividido muda no pico tardio.',
+    illo: IlloPrato,
   },
   {
     id: 'pre-bolus',
     title: 'O momento de aplicar',
     text: 'Arraste o pré-bolus de −30 a +15 min e veja o pico pós-refeição mudar.',
+    illo: IlloSensor,
   },
   {
     id: 'empilhamento',
     title: 'Empilhamento de insulina',
     text: 'Duas correções próximas demais — e a hipo que chega horas depois.',
+    illo: IlloSim,
   },
   {
     id: 'regra-dos-15',
     title: 'Regra dos 15',
     text: 'Pratique o tratamento da hipo passo a passo, sem pressa e sem exagero.',
+    illo: IlloHipo,
   },
 ]
 
@@ -40,10 +50,13 @@ export function SimIndex() {
           <li key={sim.id}>
             <Link
               to={`/simulador/${sim.id}`}
-              className="block rounded-3xl border border-hairline bg-surface p-5"
+              className="flex items-center gap-4 rounded-3xl border border-hairline bg-surface p-4"
             >
-              <p className="font-display text-xl font-light text-ink">{sim.title}</p>
-              <p className="mt-1 text-[14px] leading-snug text-ash">{sim.text}</p>
+              <sim.illo size={72} />
+              <div className="min-w-0 flex-1">
+                <p className="font-display text-xl font-light text-ink">{sim.title}</p>
+                <p className="mt-1 text-[14px] leading-snug text-ash">{sim.text}</p>
+              </div>
             </Link>
           </li>
         ))}

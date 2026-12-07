@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 3,
   title: 'Pizza, hambúrguer e o pico tardio',
   subtitle: 'Quando a contagem está certa e a glicose sobe mesmo assim',
+  oneLiner: 'Comida gordurosa engana: fica tudo calmo na primeira hora e a glicose sobe horas depois, de madrugada.',
   minutes: 8,
   quizId: 'comida-e-pre-bolus',
   sections: [

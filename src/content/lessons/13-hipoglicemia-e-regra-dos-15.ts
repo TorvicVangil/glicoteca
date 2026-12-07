@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 5,
   title: 'Hipoglicemia e a regra dos 15',
   subtitle: 'Os três níveis e o tratamento que não exagera',
+  oneLiner: 'Abaixo de 70: 15 g de açúcar rápido, 15 minutos de espera, medir de novo. Simples assim — e sem exagerar.',
   minutes: 7,
   quizId: 'hipoglicemia',
   sections: [

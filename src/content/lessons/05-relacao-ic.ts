@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 2,
   title: 'Relação insulina/carboidrato',
   subtitle: 'Quantos gramas 1 unidade cobre — e por que a manhã é diferente',
+  oneLiner: 'A relação I:C diz quantos gramas de carboidrato cada unidade de insulina cobre — e de manhã ela costuma ser mais forte.',
   minutes: 6,
   sections: [
     {

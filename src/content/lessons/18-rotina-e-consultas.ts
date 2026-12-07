@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 7,
   title: 'Rotina e consultas que rendem',
   subtitle: 'Checklists de todo dia, da semana e do consultório',
+  oneLiner: 'Registrar um pouco todo dia e investigar um problema por vez — é assim que a consulta vira ajuste de verdade.',
   minutes: 6,
   sections: [
     {

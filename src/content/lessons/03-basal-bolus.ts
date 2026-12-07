@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 2,
   title: 'O esquema basal-bolus',
   subtitle: 'Uma insulina para o fundo, outra para o que acontece',
+  oneLiner: 'Uma insulina lenta segura o dia inteiro; a rápida entra quando você come ou quando a glicose sobe.',
   minutes: 5,
   sections: [
     {

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 2,
   title: 'Fator de sensibilidade e correção',
   subtitle: 'Quanto 1 unidade derruba — e como corrigir sem exagerar',
+  oneLiner: 'O FS diz quanto cada unidade de insulina baixa a sua glicose — é a régua da correção.',
   minutes: 6,
   sections: [
     {

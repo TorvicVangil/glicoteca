@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 4,
   title: 'Nightscout e o mundo open-source',
   subtitle: 'Seus dados, seu servidor, sua URL',
+  oneLiner: 'Uma comunidade criou ferramentas abertas para ver a glicose em tempo real onde você quiser — com cuidados.',
   minutes: 7,
   sections: [
     {

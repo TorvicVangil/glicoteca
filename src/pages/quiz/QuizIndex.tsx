@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import { IlloQuiz } from '../../components/illustrations/Illustrations'
 import { PageShell } from '../../components/layout/PageShell'
 import { quizzes } from '../../content/quizzes'
 import { useProgress } from '../../lib/progress'
@@ -11,6 +12,9 @@ export function QuizIndex() {
       title="Cenários reais"
       lead="Situações do dia a dia com resposta explicada — inclusive por que as alternativas erradas parecem certas."
     >
+      <div className="mb-4 flex justify-center">
+        <IlloQuiz size={110} />
+      </div>
       <ul className="space-y-3">
         {quizzes.map((quiz) => {
           const entry = progress.quizzes[quiz.id]

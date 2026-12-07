@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 3,
   title: 'Pré-bolus',
   subtitle: 'Dar largada para a insulina antes da comida',
+  oneLiner: 'A comida é mais rápida que a insulina — aplicar 15 minutos antes deixa as duas chegarem juntas.',
   minutes: 6,
   sections: [
     {

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 4,
   title: 'Tempo no alvo (TIR)',
   subtitle: 'A métrica que enxerga o que a glicada esconde',
+  oneLiner: 'A meta é passar a maior parte do dia entre 70 e 180 — e cada pedacinho a mais já conta.',
   minutes: 6,
   sections: [
     {

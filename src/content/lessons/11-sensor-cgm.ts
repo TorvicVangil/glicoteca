@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 4,
   title: 'Usando bem o sensor',
   subtitle: 'Atraso, setas e leituras que mentem',
+  oneLiner: 'O sensor conta a história com alguns minutos de atraso — olhe a seta, não só o número.',
   minutes: 6,
   quizId: 'sensor-e-metas',
   sections: [

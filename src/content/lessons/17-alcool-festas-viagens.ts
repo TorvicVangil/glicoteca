@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 7,
   title: 'Álcool, festas e viagens',
   subtitle: 'A vida social com um pâncreas manual',
+  oneLiner: 'Festa, bebida e viagem combinam com DM1 — com três cuidados: comer junto, alarme ligado e insulina na bagagem de mão.',
   minutes: 8,
   quizId: 'vida-real',
   sections: [

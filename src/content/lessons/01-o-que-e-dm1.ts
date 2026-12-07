@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 1,
   title: 'O que acontece no corpo',
   subtitle: 'Por que o DM1 existe e por que a insulina é inegociável',
+  oneLiner: 'O corpo parou de fabricar insulina — a "chave" que deixa a energia entrar nas células. A gente repõe essa chave todos os dias.',
   minutes: 6,
   sections: [
     {

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 3,
   title: 'Contagem de carboidratos',
   subtitle: 'O método que devolve a liberdade de comer',
+  oneLiner: 'Contar os carboidratos do prato é o que permite comer de (quase) tudo cobrindo com a dose certa.',
   minutes: 7,
   sections: [
     {

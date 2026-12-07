@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   module: 5,
   title: 'Hipo grave, glucagon e madrugadas',
   subtitle: 'O plano para quando você não puder agir sozinho',
+  oneLiner: 'Se a pessoa desmaiar: nada pela boca, deitar de lado, glucagon se tiver e ligar 192. Quem está perto precisa saber disso.',
   minutes: 7,
   sections: [
     {

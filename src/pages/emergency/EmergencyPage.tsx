@@ -1,4 +1,5 @@
 import { Markdown } from '../../components/Markdown'
+import { IlloSos } from '../../components/illustrations/Illustrations'
 import { PageShell } from '../../components/layout/PageShell'
 import {
   avoidList,
@@ -15,6 +16,9 @@ export function EmergencyPage() {
       title="Emergências"
       lead="Hipoglicemia: trate primeiro, leia depois. Pessoa desacordada: role até 'Hipo grave'."
     >
+      <div className="mb-5 flex justify-center">
+        <IlloSos size={100} />
+      </div>
       <div className="space-y-8">
         <section>
           <h2 className="font-display text-2xl font-light text-ink">
