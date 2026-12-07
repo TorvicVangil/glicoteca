@@ -4,7 +4,13 @@ export const quiz: Quiz = {
   id: 'insulina-correcao',
   title: 'Insulina e correção',
   description: 'FS, I:C, insulina ativa e as contas por trás de cada dose (números fictícios).',
-  relatedLessons: ['basal-bolus', 'fator-de-sensibilidade', 'relacao-ic', 'insulina-ativa'],
+  relatedLessons: [
+    'basal-bolus',
+    'fator-de-sensibilidade',
+    'relacao-ic',
+    'insulina-ativa',
+    'matematica-da-correcao',
+  ],
   questions: [
     {
       id: 'q1',
@@ -95,6 +101,52 @@ export const quiz: Quiz = {
           text: 'É um erro de ajuste: a relação deveria ser igual o dia todo',
           correct: false,
           explanation: 'Relações diferentes por refeição são o ajuste correto e comum — o corpo não é constante ao longo do dia.',
+        },
+      ],
+    },
+    {
+      id: 'q6',
+      scenario: 'Exemplo fictício: uma pessoa usa 45 U de insulina por dia (basal + bolus), toda de ação rápida.',
+      prompt: 'Qual a estimativa inicial do FS pela regra 1800?',
+      lessonId: 'matematica-da-correcao',
+      options: [
+        {
+          text: '40 mg/dL por unidade',
+          correct: true,
+          explanation: '1800 ÷ 45 = 40. Cada unidade derrubaria ~40 mg/dL — estimativa inicial, a conferir com dados reais.',
+        },
+        {
+          text: '90 mg/dL por unidade',
+          correct: false,
+          explanation: '90 seria 1800 ÷ 20. Com DDT de 45 U, a conta dá 1800 ÷ 45 = 40.',
+        },
+        {
+          text: '33 mg/dL por unidade',
+          correct: false,
+          explanation: '33 seria a regra 1500 (1500 ÷ 45), usada para insulina Regular. Para rápida, usa-se 1800.',
+        },
+      ],
+    },
+    {
+      id: 'q7',
+      scenario: 'Exemplo fictício: FS de 50 e relação I:C de 1:10.',
+      prompt: 'Sem cobertura, quanto 25 g de carboidrato subiriam a glicose, aproximadamente?',
+      lessonId: 'matematica-da-correcao',
+      options: [
+        {
+          text: '~125 mg/dL',
+          correct: true,
+          explanation: 'Subida por grama ≈ FS ÷ I:C = 50 ÷ 10 = 5 mg/dL/g. 25 g × 5 = ~125 mg/dL.',
+        },
+        {
+          text: '~25 mg/dL',
+          correct: false,
+          explanation: 'Seria 1 mg/dL por grama. A estimativa é FS ÷ I:C = 5 mg/dL por grama → ~125.',
+        },
+        {
+          text: 'Impossível estimar sem pesar a pessoa',
+          correct: false,
+          explanation: 'O peso influencia, mas FS ÷ I:C já embute a sensibilidade da pessoa: 50 ÷ 10 = 5 mg/dL por grama.',
         },
       ],
     },

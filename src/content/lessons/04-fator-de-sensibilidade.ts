@@ -25,7 +25,7 @@ export const lesson: Lesson = {
     {
       id: 'origem',
       title: 'De onde vem o número',
-      body: 'O ponto de partida costuma ser estimado pela equipe a partir da dose total diária — as chamadas regras de **1500/1800 dividido pela dose total** — e depois refinado com dados reais. O FS pode mudar ao longo do dia, com atividade física, doença e ciclo menstrual.',
+      body: 'O ponto de partida costuma ser estimado pela equipe a partir da dose total diária — as chamadas regras de **1500/1800 dividido pela dose total** (veja [A matemática da correção](/aprender/matematica-da-correcao)) — e depois refinado com dados reais. O FS pode mudar ao longo do dia, com atividade física, doença e ciclo menstrual.',
     },
     {
       id: 'cuidado',

@@ -26,6 +26,14 @@ export const glossary: GlossaryEntry[] = [
     lessonId: 'insulina-ativa',
   },
   {
+    id: 'ddt',
+    term: 'DDT',
+    full: 'Dose diária total',
+    short: 'Soma de toda a insulina de um dia típico: basal + todos os bolus. É a base das regras 1800, 1500 e 500.',
+    long: 'Para estimar, some a insulina de vários dias comuns e tire a média — dias atípicos (doença, festa, muito exercício) distorcem o número. Da DDT saem as estimativas iniciais: FS ≈ 1800 ÷ DDT (rápida) e relação I:C ≈ 500 ÷ DDT, sempre refinadas depois com dados reais junto à equipe.',
+    lessonId: 'matematica-da-correcao',
+  },
+  {
     id: 'tir',
     term: 'TIR',
     full: 'Time in range / tempo no alvo',

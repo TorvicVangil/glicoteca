@@ -5,6 +5,7 @@ import { lesson as l03 } from './03-basal-bolus'
 import { lesson as l04 } from './04-fator-de-sensibilidade'
 import { lesson as l05 } from './05-relacao-ic'
 import { lesson as l06 } from './06-insulina-ativa'
+import { lesson as l06b } from './06b-matematica-da-correcao'
 import { lesson as l07 } from './07-contagem-de-carboidratos'
 import { lesson as l08 } from './08-refeicoes-gordurosas'
 import { lesson as l09 } from './09-pre-bolus'
@@ -31,7 +32,7 @@ export const modules: ModuleInfo[] = [
 ]
 
 export const lessons: Lesson[] = [
-  l01, l02, l03, l04, l05, l06, l07, l08, l09, l10,
+  l01, l02, l03, l04, l05, l06, l06b, l07, l08, l09, l10,
   l11, l12, l13, l14, l15, l16, l17, l18, l19,
 ]
 
