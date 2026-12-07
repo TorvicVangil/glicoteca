@@ -35,7 +35,7 @@ export function TrainerPage() {
     <PageShell
       eyebrow="Treino"
       title="Pratique a conta"
-      lead="Cenários sorteados com números fictícios: você calcula, o app confere e mostra o caminho."
+      lead="As fórmulas são as reais — os personagens são sorteados. Você calcula, o app confere e mostra o caminho."
     >
       <div className="mb-4 flex items-center justify-between">
         <IlloTreino size={84} />

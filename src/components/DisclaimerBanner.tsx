@@ -18,12 +18,13 @@ export function DisclaimerModal() {
         </h2>
         <div className="mt-3 space-y-2 text-[15px] leading-relaxed text-ink">
           <p>
-            A Glicoteca explica o <strong>raciocínio</strong> por trás do manejo do diabetes.
-            Todos os números de dose que aparecem são <strong>exemplos fictícios</strong>.
+            As regras, metas e fórmulas da Glicoteca são <strong>reais</strong>, tiradas das
+            diretrizes (SBD, ADA, AACE). Já os exemplos resolvidos usam{' '}
+            <strong>personagens fictícios</strong> — como num livro.
           </p>
           <p>
-            Seu fator de sensibilidade, sua relação insulina/carboidrato, seu alvo e qualquer
-            mudança de estratégia devem ser definidos com seu endocrinologista e nutricionista.
+            A sua dose é outra história: fator de sensibilidade, relação I:C e alvo são seus,
+            e quem os define com você é seu endocrinologista e nutricionista.
           </p>
           <p>Nada aqui substitui orientação médica.</p>
         </div>
@@ -43,8 +44,9 @@ export function DisclaimerModal() {
 export function FictitiousBadge() {
   return (
     <p className="rounded-xl border border-gold-pale bg-gold-pale/30 px-3 py-2 text-[13px] leading-snug text-espresso dark:text-ink">
-      <strong>Números fictícios.</strong> Simulação educativa — não use para calcular doses
-      reais. Parâmetros são definidos com sua equipe de saúde.
+      <strong>Regras reais, personagens fictícios.</strong> As fórmulas vêm das diretrizes;
+      os números dos exemplos são inventados para ensinar a conta. A sua dose é definida com
+      sua equipe de saúde.
     </p>
   )
 }

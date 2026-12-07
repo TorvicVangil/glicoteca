@@ -82,8 +82,9 @@ export function Home() {
       </div>
 
       <p className="mt-8 text-[13px] leading-relaxed text-ash">
-        Material educativo com números fictícios — não substitui orientação médica. Doses reais
-        são definidas com sua equipe de saúde.
+        Material educativo: regras e metas reais das diretrizes, exemplos com personagens
+        fictícios. Não substitui orientação médica — sua dose é definida com sua equipe de
+        saúde.
       </p>
     </main>
   )

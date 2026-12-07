@@ -40,7 +40,7 @@ export function SimIndex() {
     <PageShell
       eyebrow="Simulador"
       title="Veja as curvas"
-      lead="Brinque com um corpo de exemplo e entenda o formato de cada fenômeno. Tudo fictício: serve para aprender o raciocínio, nunca para calcular dose."
+      lead="Brinque com um corpo de exemplo e entenda o formato de cada fenômeno — os fenômenos são reais, o corpo é fictício. Serve para aprender o raciocínio, nunca para calcular dose."
     >
       <div className="mb-5">
         <FictitiousBadge />
